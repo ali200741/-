@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الحريف</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Cairo,sans-serif;
+}
+
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+background:linear-gradient(-45deg,#111,#222,#000,#333);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.card{
+width:360px;
+background:rgba(25,25,25,.9);
+padding:30px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 0 25px rgba(0,0,0,.6);
+backdrop-filter:blur(8px);
+}
+
+.card img{
+width:130px;
+height:130px;
+border-radius:50%;
+border:4px solid #fff;
+object-fit:cover;
+}
+
+h1{
+color:#fff;
+margin:15px 0 8px;
+font-size:32px;
+}
+
+p{
+color:#bbb;
+margin-bottom:20px;
+}
+
+.btn{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:10px;
+background:#2a2a2a;
+color:#fff;
+text-decoration:none;
+padding:15px;
+margin:12px 0;
+border-radius:15px;
+font-size:20px;
+transition:.3s;
+position:relative;
+overflow:hidden;
+}
+
+.btn::before{
+content:"";
+position:absolute;
+left:-100%;
+top:0;
+width:100%;
+height:100%;
+background:rgba(255,255,255,.15);
+transition:.5s;
+}
+
+.btn:hover::before{
+left:100%;
+}
+
+.btn:hover{
+background:#444;
+transform:translateY(-3px);
+}
+
+.footer{
+margin-top:20px;
+color:#888;
+font-size:14px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<img src="profile.jpg" alt="Profile">
+
+<h1>🙂 الحريف</h1>
+
+<p>كل حساباتي الرسمية 👇</p>
+<a class="btn" href="https://www.facebook.com/share/17rzczdvvn/" target="_blank">
+<i class="fab fa-facebook"></i> Facebook
+</a>
+
+<a class="btn" href="https://www.instagram.com/a_l_i2_00_7" target="_blank">
+<i class="fab fa-instagram"></i> Instagram
+</a>
+
+<a class="btn" href="https://www.tiktok.com/@a_l_i2_00_7" target="_blank">
+<i class="fab fa-tiktok"></i> TikTok
+</a>
+
+<a class="btn" href="https://t.me/c_a_y_e_n" target="_blank">
+<i class="fab fa-telegram"></i> Telegram
+</a>
+
+<a class="btn" href="https://wa.me/201018156354" target="_blank">
+<i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+
+<div class="footer">
+Made with ❤️ by Ali
+</div>
+
+</div>
+
+<audio id="music" loop>
+    <source src="owCFBUsqQE5HiJQMMtwfBFELYDtveEI57Yamwg.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.onload = function () {
+    const music = document.getElementById("music");
+
+    music.play().catch(() => {
+        document.body.addEventListener("click", () => {
+            music.play();
+        }, { once: true });
+    });
+};
+</script>
+
+</body>
+</html>
